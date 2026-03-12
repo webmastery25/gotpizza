@@ -1,0 +1,20 @@
+HTTrack3.49-2 launched on Mon, 09 Mar 2026 18:22:30 at https://gotpizza.com +*gotpizza.com/*
+(httrack https://gotpizza.com -O ./mirror/gotpizza.com +*gotpizza.com/* -r5 -%e5 -d -c2 -%c1 -T30 -R5 -s0 -q -%v )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:25:32	Warning: 	Moved Permanently for https://gotpizza.com/?p=569
+18:25:32	Warning: 	File has moved from https://gotpizza.com/?p=569 to https://gotpizza.com/about-us/
+18:25:32	Warning: 	Moved Permanently for https://gotpizza.com/?p=570
+18:25:32	Warning: 	File has moved from https://gotpizza.com/?p=570 to https://gotpizza.com/menu/
+18:25:32	Warning: 	Moved Permanently for https://gotpizza.com/?p=1413
+18:25:32	Warning: 	File has moved from https://gotpizza.com/?p=1413 to https://gotpizza.com/gallery/
+18:25:33	Warning: 	Moved Permanently for https://gotpizza.com/?p=571
+18:25:33	Warning: 	File has moved from https://gotpizza.com/?p=571 to https://gotpizza.com/contact-us/
+18:25:33	Error: 	"Not Found" (404) at link https://gotpizza.com/wp-content/plugins/wpforms-lite/assets/pro/images/times-solid-white.svg (from https://gotpizza.com/wp-content/plugins/wpforms-lite/assets/css/frontend/classic/wpforms-base.min.css?ver=1.9.9.4)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 3 seconds : 155 links scanned, 150 files written (35678439 bytes overall) [35857986 bytes received at 195945 bytes/sec], 10.4 requests per connection
+(1 errors, 8 warnings, 0 messages)
